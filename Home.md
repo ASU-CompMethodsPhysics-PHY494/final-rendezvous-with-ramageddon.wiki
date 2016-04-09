@@ -1,3 +1,8 @@
-Welcome to the final-rendezvous-with-ramageddon wiki!
+## Welcome to the final-rendezvous-with-ramageddon wiki!
 
-I am sure we will add more here. Please look to the right of the screen for additional pages that may have been added.
+### Saturday April 9th, 2016: 2 weeks and 5 days until ramageddon
+#### Objectives:
+- [] Break down the workload.
+- [] Decide on simulation details; accuracy of calculations
+- [] Gather resources
+- [] Figure out how far we can get in the code given what we have
