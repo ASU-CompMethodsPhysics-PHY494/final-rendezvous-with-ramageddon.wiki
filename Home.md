@@ -6,6 +6,17 @@
 
 #### Objectives:
 - [ ] Break down the workload.
-- [ ] Decide on simulation details; accuracy of calculations
+> Break into 3 major parts; Week 1, Week 2, Week 3
+>> Week 1:
+>> [ ] Simulate the entire solar system; create force, and integrator algorithms for all planets 
+>> [ ] Work out Rama's hyperbolic orbit 
+>> [ ] Possibility try to work on the graphics (for the poster)
+
+- [ ] Decide on simulation details
+>> Decide on how accurate we want the simulation; real-time vs arbitrary
+>> Coordinate system
+>> Gather appropriate parameters
 - [ ] Gather resources
+>> Gather code from previous assignments that may be useful
 - [ ] Figure out how far we can get in the code given what we have
+> Try to create some bare-bones code that can be adjusted to suit our needs
