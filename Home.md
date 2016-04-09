@@ -6,6 +6,7 @@
 
 #### Objectives:
 - [ ] Break down the workload.
+
 > Break into 3 major parts; Week 1, Week 2, Week 3
 
 >> Week 1 Objectives:
