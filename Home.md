@@ -13,10 +13,10 @@
 >> [ ] Possibility try to work on the graphics (for the poster)
 
 - [ ] Decide on simulation details
->> Decide on how accurate we want the simulation; real-time vs arbitrary
->> Coordinate system
->> Gather appropriate parameters
+> Decide on how accurate we want the simulation; real-time vs arbitrary
+> Coordinate system
+> Gather appropriate parameters
 - [ ] Gather resources
->> Gather code from previous assignments that may be useful
+> Gather code from previous assignments that may be useful
 - [ ] Figure out how far we can get in the code given what we have
 > Try to create some bare-bones code that can be adjusted to suit our needs
