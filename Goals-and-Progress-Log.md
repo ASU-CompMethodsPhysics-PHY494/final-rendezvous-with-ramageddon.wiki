@@ -23,7 +23,7 @@ Things to have for initialization:
 
 - [ ] Solar Mass
 
-4/9/16 -- Jodan
+4/9/16 -- Jordan
 I've worked on the code a little bit and found a few errors that were stopping us from getting anything decent. I used the Uranus and Neptune values from the hw and it looks like they produce stable orbits. I've been looking around the JPL website and I also think I've figured out a way of getting the other planets working right.
 
 4/7/16 -- Andy
