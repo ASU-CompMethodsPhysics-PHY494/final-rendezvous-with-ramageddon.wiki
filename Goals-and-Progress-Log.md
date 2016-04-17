@@ -11,20 +11,37 @@ Initial Goals:
 
 Things to have for initialization:
 
-- [ ] Planet masses.
+- [x] Planet masses.
 
-- [ ] Planet orbital velocities.
+- [x] Planet orbital velocities.
 
-- [ ] Planet radii from Sun.
+- [x] Planet radii from Sun.
 
 - [ ] Planet radii of themselves?
 
-- [ ] Planet orientation in the ecpliptic plane?
+- [x] Planet orientation in the ecpliptic plane?
 
-- [ ] Solar Mass
+- [x] Solar Mass
 
-4/9/16 -- Jordan
+---
+**4/17/16 -- Andy**
+
+After our work this week and yesterday there are some bugs to squash:
+>The calculations don't consider the change in orbit velocity which leads some of the orbits to either be highly out of the ecliptic plane, or thrown out of solar system in general.
+
+Considering that Rama will only be in the solar system for ~ 8 years it may be economical to adjust the scenario to planets restricted to the same plane, and maybe just Jupiter, Mars, Earth, Venus, Mercury.
+
+---
+**4/10/15 -- Andy**
+
+Worked with the functions Jordan has written to present the orbits of considered planets over 240 years. Only in 2D. Eris is really far away!
+
+---
+**4/9/16 -- Jordan**
+
 I've worked on the code a little bit and found a few errors that were stopping us from getting anything decent. I used the Uranus and Neptune values from the hw and it looks like they produce stable orbits. I've been looking around the JPL website and I also think I've figured out a way of getting the other planets working right.
 
-4/7/16 -- Andy
+---
+**4/7/16 -- Andy**
+
 I have added a directory/folder to the ```master``` branch. It currently only contains the solutions posted to our hw06 assignment. I think this will be helpful in getting some of the orbits set. I also made a branch for myself but I think we should discuss if this is a good idea or not since I worry it will alienate us from working together on the same code? Maybe we just communicate on what is pushed to master branch and then we all pull from that as well? We shall decide!
