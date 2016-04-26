@@ -22,7 +22,16 @@ Things to have for initialization:
 - [x] Planet orientation in the ecpliptic plane?
 
 - [x] Solar Mass
+---
+**4/25/2016 -- Ashley/Andy**
+Put together the rough organization of the Rama trajectory. We have a working hyperbolic orbit!
+The next step is to ensure it's trajectory is adequate and concerning to the humans of Earth.
 
+---
+**4/24/2016 -- Team**
+
+We got together as a team today and looked over our progress and next steps. We began and mostly finished cleaning up the procedures to propagate the planets in their correct orbits, inclinations etc. We started looking into what it will take to have Rama travel through the system in a hyperbolic orbit instead of parabolic like the planets.
+Discussed the next week and when we want to start working on the poster and presentation.
 ---
 **4/17/16 -- Andy**
 
