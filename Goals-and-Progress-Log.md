@@ -24,6 +24,10 @@ Things to have for initialization:
 - [x] Solar Mass
 
 ---
+**4/30/16 -- Ashley**
+Began putting together information and organization for poster and abstract paper.
+
+---
 **4/26 - 5/1 -- Team**
 Worked to get a healthy, Earth-threatening trajectory of Rama. Incorporated the use of VPython to visualize the scenario. Cleaning up and re-arranging of code to have flow run smoothly. Preparations to organize everything for submission.
 
