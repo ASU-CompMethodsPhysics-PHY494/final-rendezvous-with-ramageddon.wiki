@@ -24,6 +24,10 @@ Things to have for initialization:
 - [x] Solar Mass
 
 ---
+**4/26 - 5/1 -- Team**
+Worked to get a healthy, Earth-threatening trajectory of Rama. Incorporated the use of VPython to visualize the scenario. Cleaning up and re-arranging of code to have flow run smoothly. Preparations to organize everything for submission.
+
+---
 **4/25/2016 -- Ashley/Andy**
 Put together the rough organization of the Rama trajectory. We have a working hyperbolic orbit!
 The next step is to ensure it's trajectory is adequate and concerning to the humans of Earth.
