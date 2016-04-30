@@ -1,7 +1,7 @@
 ## Welcome to the final-rendezvous-with-ramageddon wiki!
 
-### Sunday April 16th, 2016: 
-### 1 week and 2 days until Ramageddon
+### Saturday April 30th, 2016: 
+### 6 days until Ramageddon
 
 
 #### Objectives:
